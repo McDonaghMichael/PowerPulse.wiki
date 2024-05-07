@@ -7,3 +7,7 @@ PowerPulse has a extensive library available for all users. The main sections of
 1. Once you have the page opened, you can select whichever option you want, for this example I will choose **Strength**. Another page will open as shown below with list of all the workouts available for when working on gaining more strength.
 ![image](https://github.com/McDonaghMichael/PowerPulse/assets/93167717/3be1bf0e-aceb-46af-b0d7-8fd439451cbe)
 
+1. Choose from any of the workout examples on the list to see the information on it
+![image](https://github.com/McDonaghMichael/PowerPulse/assets/93167717/b3cda6ce-26f6-48e4-8980-14cf0024bb4d)
+
+
