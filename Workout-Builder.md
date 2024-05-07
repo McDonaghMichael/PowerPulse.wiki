@@ -9,4 +9,8 @@ There are alot of different workouts required when working on certain muscles, w
 ![image](https://github.com/McDonaghMichael/PowerPulse/assets/93167717/f6c088ff-c4ee-4162-816b-48c33512af27)
 
 1. As shown above you can either add the workout to the workout routine, or simply explore it.
-> Workout 
+**Exploring Workout Example**
+![image](https://github.com/McDonaghMichael/PowerPulse/assets/93167717/1210e4bd-dce6-4142-9a72-14185b5ab034)
+
+1. Once you add the workout to the routine, it will appear in the routine as shown below, allowing you to edit the reps, sets, rest time and whether or not you wish to explore the workout like above or remove it from the routine entirely.
+![image](https://github.com/McDonaghMichael/PowerPulse/assets/93167717/1be2ba5f-6577-4dc7-801e-1e9dadd58e76)
