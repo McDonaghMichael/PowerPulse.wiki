@@ -4,4 +4,6 @@ PowerPulse has a extensive library available for all users. The main sections of
 1. Upon opening the exercise library you will be greated with an animation and three options as mentioned above.
 ![image](https://github.com/McDonaghMichael/PowerPulse/assets/93167717/40d56bc0-71eb-4c98-ab18-896f01317d2f)
 
-1. Once you have the page opened, you can select whichever option you want, for this example I will choose **Strength**.
+1. Once you have the page opened, you can select whichever option you want, for this example I will choose **Strength**. Another page will open as shown below with list of all the workouts available for when working on gaining more strength.
+![image](https://github.com/McDonaghMichael/PowerPulse/assets/93167717/3be1bf0e-aceb-46af-b0d7-8fd439451cbe)
+
