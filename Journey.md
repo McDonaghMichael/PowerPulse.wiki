@@ -1,1 +1,2 @@
-Test
+## Information
+As many people in fitness struggle with where to start, what their goals are, etc. Our interactive fitness journey will go through some of the basics of **Loosing Weight**, **Gaining Muscle** and **Body Recomposition**.
