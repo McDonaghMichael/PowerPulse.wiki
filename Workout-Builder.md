@@ -17,8 +17,8 @@ There are alot of different workouts required when working on certain muscles, w
 
 1. Once you have enough workouts added to your routine, click on **Save Workout**, which will prompt you to enter the routine name before confirming.
 
-_Feature is only demonstration but does not save to the device_
+ _Feature is only demonstration but does not save to the device_
 
-![image](https://github.com/McDonaghMichael/PowerPulse/assets/93167717/cc285e21-e000-4853-8b7d-b497ebe96140)
+ ![image](https://github.com/McDonaghMichael/PowerPulse/assets/93167717/cc285e21-e000-4853-8b7d-b497ebe96140)
 
 
