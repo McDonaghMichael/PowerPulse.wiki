@@ -3,5 +3,7 @@ Welcome to PowerPulse, an interactive, dynamic fitness app! Ranging from being a
 ## Main Features
 
 ## Small Features
+- Random Quotes - The navigation menu fetches random quotes from `https://jsonblob.com/api/jsonBlob/1237014232670527488` to display to the user
 
-## Plugins Used
+## Dependencies
+- [NG-Icons](https://github.com/ng-icons/ng-icons) - Primarily used for when setting the social icons for the application, mostly present in the navigation menu
