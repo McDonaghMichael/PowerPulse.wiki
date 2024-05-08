@@ -10,7 +10,9 @@ Welcome to PowerPulse, an interactive, dynamic fitness app! Ranging from being a
 ### **Blogs**
 > Since most people read fitness articles and books, I added a blog page at `http://localhost:8100/blogs` which showcases the latest blogs posted from the PowerPulse community
 
-## Small Features
+## Small Feature
+### Home Page Updates
+> Test
 ### **Random Quotes**
 > The navigation menu fetches random quotes from `https://jsonblob.com/api/jsonBlob/1237014232670527488` to display to the user
 
