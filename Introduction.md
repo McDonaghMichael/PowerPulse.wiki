@@ -1,9 +1,20 @@
 Welcome to PowerPulse, an interactive, dynamic fitness app! Ranging from being able to create your very own workout plan with the aid of our interactive and well informed exercise library, to going through our interactive journey to help get you started.
 
 ## Main Features
+### **Exercise Library**
+> Our exercise library in `http://localhost:8100/library` has a wide range of workouts for _Strength_, _Cardiovascular_ and _Flexibility_.
+### **Workout Builder**
+> Found in `http://localhost:8100/builder` allows you to create and customise workouts for your routine. The `Save Workout` will allow you to save the workout with its name, but will not actually save as the functionality was never meant to be implemented, mainly for design
+
 
 ## Small Features
-- Random Quotes - The navigation menu fetches random quotes from `https://jsonblob.com/api/jsonBlob/1237014232670527488` to display to the user
+### **Random Quotes**
+> The navigation menu fetches random quotes from `https://jsonblob.com/api/jsonBlob/1237014232670527488` to display to the user
 
-## Dependencies
-- [NG-Icons](https://github.com/ng-icons/ng-icons) - Primarily used for when setting the social icons for the application, mostly present in the navigation menu
+## Plugins
+### **[Capacitor/share](https://capacitorjs.com/docs/apis/share)**
+> This Capacitor plugin allows me to implement sharing functionality to my social icons to allow to share the page information to that social media space.
+
+## Node Dependencies
+### **[NG-Icons](https://github.com/ng-icons/ng-icons)**
+> Primarily used for when setting the social icons for the application, mostly present in the navigation menu
