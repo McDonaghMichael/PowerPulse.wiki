@@ -10,7 +10,7 @@ Welcome to PowerPulse, an interactive, dynamic fitness app! Ranging from being a
 ### **Blogs**
 > Since most people read fitness articles and books, I added a blog page at `http://localhost:8100/blogs` which showcases the latest blogs posted from the PowerPulse community
 
-## Small Feature
+## Small Features
 ### Dynamic Home Page
 > The home page of the application has two cards, one for exercise and the other for blogs. It chooses a random blog and exercise to be displayed along with the button to explore/read more about them.
 ### **Random Quotes**
