@@ -14,7 +14,7 @@ Welcome to PowerPulse, an interactive, dynamic fitness app! Ranging from being a
 ### Dynamic Home Page
 > The home page of the application has two cards, one for exercise and the other for blogs. It chooses a random blog and exercise to be displayed along with the button to explore/read more about them.
 ### **Random Quotes**
-> The navigation menu fetches random quotes from `https://jsonblob.com/api/jsonBlob/1237014232670527488` to display to the user
+> The navigation menu fetches random quotes from [HERE](https://jsonblob.com/api/jsonBlob/1237014232670527488) to display to the user
 
 ## Plugins
 ### **[Capacitor/share](https://capacitorjs.com/docs/apis/share)**
