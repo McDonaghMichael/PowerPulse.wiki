@@ -1,6 +1,8 @@
 ## Information
 There are alot of different workouts required when working on certain muscles, with our workout builder you will be able to select the muscle you want to workout, add the workouts to your routine, edit the sets, reps and rest of it too.
 
+[JSON Data Link](https://jsonblob.com/api/jsonBlob/1237078231554580480)
+
 ## How to use
 1. Head on over to `http://localhost:8100/builder` and you will be presented with a page as shown. Alternatively you can select `Workout Builder` from the side menu.
 ![image](https://github.com/McDonaghMichael/PowerPulse/assets/93167717/daf8645e-9c9d-443b-bf86-710d04e61729)
