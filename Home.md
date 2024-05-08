@@ -5,7 +5,10 @@ Welcome to PowerPulse, an interactive, dynamic fitness app! Ranging from being a
 > Our exercise library in `http://localhost:8100/library` has a wide range of workouts for _Strength_, _Cardiovascular_ and _Flexibility_.
 ### **Workout Builder**
 > Found in `http://localhost:8100/builder` allows you to create and customise workouts for your routine. The `Save Workout` will allow you to save the workout with its name, but will not actually save as the functionality was never meant to be implemented, mainly for design
-
+### **Journey**
+> In order to aid users on knowledge of _Loosing Fat_, _Gaining Muscle_ and _Body Recomposition_, the `http://localhost:8100/journey` page offers a dynamic way of learning about each of those topics.
+### **Blogs**
+> Since most people read fitness articles and books, I added a blog page at `http://localhost:8100/blogs` which showcases the latest blogs posted from the PowerPulse community
 
 ## Small Features
 ### **Random Quotes**
