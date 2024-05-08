@@ -1,5 +1,7 @@
 ## Information
-PowerPulse is full of information, which is why Blogs have been added as a feature, this will allow for daily readings of different in depth fitness questions and topics
+PowerPulse is full of information, which is why Blogs have been added as a feature, this will allow for daily readings of different in depth fitness questions and topics. 
+
+[JSON Data Link](https://jsonblob.com/api/jsonBlob/1237079230486798336)
 
 ## How to use
 1. Head on over to `http://localhost:8100/blogs` and you will be presented with a page as shown. Alternatively you can select `Blogs` from the side menu. This is where you will be greeted with all of the latest fitness related blogs as shown.
